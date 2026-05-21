@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+     <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+     <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+    <title>Abdallah Salim | Portfolio</title>
+
+</head>
+<body>
+    
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <h2 class="logo">Abdallah<span>Dev</span></h2>
+
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+
+    <div class="hero-text fade-in">
+
+        <p class="intro">Hello, I'm</p>
+
+        <h1>Abdallah Salim</h1>
+
+        <h2>software Developer</h2>
+
+        <p class="description">
+            I create websites, using VS Code | I'm also a creative thinker | Django Enthusiast.
+            I also build modern mobile applications and backend solutions using Kotlin,
+            Django, Firebase, REST APIs, and M-Pesa integration.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">View Projects</a>
+
+            <a href="cv.pdf" class="btn secondary" download>
+                Download CV
+            </a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/dizzy-dala"><i class="fab fa-github"></i></a>
+        </div>
+
+    </div>
+
+    <div class="hero-image fade-in">
+        <img src="images/profile.jpg" alt="Profile Picture">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate software developer based in Mombasa, Kenya.
+            I'm focused on building  clean, responsive and user-friendly websites.
+            I also specialize in Android development and backend engineering using
+            technologies such as Kotlin, Django, Firebase, REST APIs,
+            and payment integrations.
+        </p>
+
+        <p>
+            I enjoy solving real-world problems through software and continuously
+            improving my skills by building practical projects.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills reveal">
+
+    <div class="container">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fab fa-android"></i>
+                <h3>Android Development</h3>
+                <p>Kotlin, Android Studio, XML, Jetpack</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-info"></i>
+                <h3>Frontend & Django</h3>
+                <p>VS Code, Bootsrap</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-server"></i>
+                <h3>Backend Development</h3>
+                <p>Python, Django, REST APIs</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>Database & Cloud</h3>
+                <p>Firebase, SQLite, PostgreSQL</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-github"></i>
+                <h3>Tools</h3>
+                <p>GitHub, VS Code, Postman, Render</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+                </div>
+
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <img src="images/projecj.jpg" alt="Backend API">
+
+                <div class="project-content">
+
+                    <h3>Power Track</h3>
+
+                    <p>
+                        PowerTrack is a smart utility management app that helps users monitor electricity token usage,
+                        track consumption, receive alerts, and purchase tokens digitally through a mobile platform.
+
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>REST Framework</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/dizzy-dala/powertrack.git">GitHub</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact reveal">
+
+    <div class="container">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="6" placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 Abdallah Issa | All Rights Reserved</p>
+
+</footer>
+
+<!-- DARK MODE BUTTON -->
+<button id="darkModeBtn">
+    <i class="fas fa-moon"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
